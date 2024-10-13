@@ -36,8 +36,9 @@ The aim is to create a calendar app that helps users optimize their leave and va
    - The app will suggest optimal dates to take leave, focusing on maximizing the user's time off.
    - Example: If a public holiday falls on a Thursday, the app will suggest taking the adjacent Friday off to create a long weekend. These suggestions will be marked in **purple**.
    - Example 2: If Thursday is a holiday and the Thursday a week before is also a holiday, the previous friday and Monday, Tuesday, Wednesday and the friday after the second Thursday is a suggested days to take offs which will make a longer vacation of 11 days.
+   - Example 3: If I have already taken a leave on a Monday and there is an upcoming public holiday on a Thursday, I'll be suggested to take the subsequent Tuesday, Wednesday and Friday off to make it an extended week off. 
    - Users can lock the suggested leave dates, turning them **dark blue**, or reject the suggestions, turning the date **red**, and triggering a revision of the suggestion list.
-   - Suggestions will aim to distribute leave days evenly across the year, aligning with both the user’s preferred periods and leave balance.
+   - Suggestions will aim to distribute leave days evenly across the year, aligning with both the user’s preferred and unpreffered periods (for taking offs), take the remaining leave balance into account.
 
 ### 8. **Export Options**:
    - Users can export a **color-coded calendar** for printing.

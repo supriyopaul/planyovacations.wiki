@@ -14,8 +14,6 @@ The aim is to create a calendar app that helps users optimize their leave and va
      - 4-day workweek
      - 5-day workweek
      - 6-day workweek
-   - Weekends will be highlighted in **light gray**.
-   - Users can choose to hide weekends if desired.
 
 ### 3. **Public Holidays**:
    - Users can manually mark public holidays on the calendar, which will appear in **blue**.
@@ -23,7 +21,6 @@ The aim is to create a calendar app that helps users optimize their leave and va
 
 ### 4. **Planned Leaves**:
    - Users can mark planned leaves, specifying the reason for each leave. These dates will be colored in **orange**.
-   - **Half-day leaves** are supported, in which case the date will be **half-orange**.
 
 ### 5. **Leave Balance**:
    - Users can input their total leave balance, specifying the number of days they are entitled to take off.
@@ -49,9 +46,7 @@ The aim is to create a calendar app that helps users optimize their leave and va
    - Users can restore this data by importing the backup on the same or a different device.
 
 ## Additional Considerations:
-   - **Dark Mode**: An optional dark mode for a more comfortable user experience in low-light environments.
    - **Import from Other Calendars**: Allow users to import events from personal calendars (Google Calendar, Outlook, etc.) to avoid scheduling conflicts.
-   - **Reminders & Notifications**: Users can opt in to receive notifications about upcoming planned leaves or suggested leave dates.
    - **Multi-User Support (Optional)**: Provide an option for storing data locally, or offer an optional login for those who wish to sync their data across multiple devices.
 
 ---
